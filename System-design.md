@@ -1,4 +1,4 @@
-> System Design
+System Design
 
 Documentation about how the Motobug Engine system is designed. 
 
