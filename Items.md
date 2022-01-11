@@ -1,4 +1,4 @@
-[System Design](System-design) > Items
+[System Design](System-design) > (Items)
 
 # Item System Design
 
