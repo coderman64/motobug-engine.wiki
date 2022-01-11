@@ -57,7 +57,7 @@ If set to true, the character will collide with the item as if it were a solid o
 ### platform
 If set to true, the object will have collision, like with `solid`, however, the object can only be collided with from the top. This allows you to jump through the bottom of platforms.
 
-## hrid (unused)
+### hrid (unused)
 
 Short for "human-readable ID". A short string describing the item, used for debugging. It currently is unused, but should be included for future compatibility.
 
