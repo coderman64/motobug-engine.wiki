@@ -1,3 +1,7 @@
+(Resources)
+
+# Resources
+
 This is a non-exhaustive list of external resources to help get started with the project:
 - [Motobug Engine Designer/Motobug Studio](https://github.com/coderman64/motobug-engine-designer) is the companion project to this project. It is a level-editor and game design tool for Motobug that is designed to make it much easier to build full games. It is still early in development.
 - The [Sonic Physics Guide](https://info.sonicretro.org/Sonic_Physics_Guide) can be referenced to keep physics relatively similar to the classic games. 
